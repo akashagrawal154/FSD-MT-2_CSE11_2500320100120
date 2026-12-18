@@ -12,6 +12,8 @@ connectDB();
 app.use(cors());
 app.use(express.json());
 app.use('/api/rooms', require('./routes/roomRoutes'));
+app.use('/api/customers', require('./routes/customerRoutes'));
+app.use('/api/bookings', require('./routes/bookingRoutes'));
 app.get('/', (req, res) => {
     res.send('Hotel Room Booking API Running');
 });
